@@ -1,6 +1,3 @@
-# AIOX LOG - DevTask Flow
-*Registro das interações do YOLO Mode*
-
 ## 1. @pm (Product Manager)
 **Ação:** Definição do PRD (Product Requirements Document).
 **Resultado:** Criado arquivo `docs/PRD.md` com os requisitos funcionais, não funcionais e regras de negócio para o DevTask Flow.
